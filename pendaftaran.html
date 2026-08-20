@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>FORM PENDAFTARAN</h2>
+
+        <form>
+
+            <label>Nama Lengkap</label>
+            <input value="keyzra ganteng" type="text" placeholder="Masukkan nama lengkap" required>
+
+            <label>NIS</label>
+            <input type="number" placeholder="Masukkan NIS" required>
+
+            <label>Kelas</label>
+            <select required>
+                <option value="" disabled selected>-- Pilih Kelas --</option>
+                <option value="xt1">X TKJ 1</option>
+                <option value="xt2">X TKJ 2</option>
+                <option value="xt3">X TKJ 3</option>
+                <option value="xr1">X RPL 1</option>
+                <option value="xr2">X RPL 2</option>
+                <option value="xr3">X RPL 3</option>
+                <option value="xr4">X RPL 4</option>
+                <option value="xr5">X RPL 5</option>
+                <option value="xr6">X RPL 6</option>
+                <option value="xp1">X PG 1</option>
+                <option value="xp2">X PG 2</option>
+            </select>
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan email" required>
+
+            <label>No. HP</label>
+            <input type="number" placeholder="08xxxxxxxxxx" required>
+
+            <label>Jenis Kelamin</label>
+            <div class="gender">
+                <input type="radio" name="gender" value="L">
+                Laki-laki
+
+                <input type="radio" name="gender" value="P">
+                Perempuan
+            </div>
+
+            <label>Alamat</label>
+            <textarea placeholder="Masukkan alamat"></textarea>
+
+            <button type="submit">DAFTAR</button>
+
+        </form>
+
+    </div>
+    <img src="gambar.jpg" alt="Gambar Contoh" width="300" style="display: block; margin: 20px auto;">
+
+</body>
+</html>
